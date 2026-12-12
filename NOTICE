@@ -1,0 +1,28 @@
+
+THIRD-PARTY SOFTWARE NOTICES
+
+Project: YouTube Video Downloader By Mohit
+Developer: Mohit Verma
+
+This project uses external software tools. These tools are separate projects
+and are not owned by the developer of this repository.
+
+1. yt-dlp
+   Website: https://github.com/yt-dlp/yt-dlp
+   License: Unlicense for the upstream source/PyPI distributions.
+   Certain standalone builds may contain components under other licenses.
+   The applicable notices depend on the distribution used.
+
+2. Deno
+   Website: https://deno.com/
+   License: MIT
+
+3. FFmpeg
+   Website: https://ffmpeg.org/
+   License: LGPL or GPL depending on the build configuration.
+
+These dependencies are installed and used separately by the user.
+This repository does not claim ownership of these projects.
+
+All third-party trademarks and copyrights belong to their respective owners.
+Refer to the official projects for their complete license terms.

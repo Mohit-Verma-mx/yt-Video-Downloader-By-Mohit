@@ -1,0 +1,30 @@
+
+# Downloaded media
+downloads/
+YouTube Downloads/
+*.mp4
+*.mkv
+*.webm
+*.mp3
+*.m4a
+
+# Download history and temporary files
+downloaded.txt
+*.part
+*.ytdl
+*.temp
+
+# Logs
+*.log
+logs/
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local configuration and secrets
+.env
+.env.*
+secrets/
