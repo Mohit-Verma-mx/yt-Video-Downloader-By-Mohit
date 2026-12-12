@@ -1,3 +1,27 @@
+
+<div align="center">
+
+<img src="assets/banner.webp" width="100%" alt="Mohit YouTube Downloader Banner"/>
+
+# yt-Video-Downloader By Mohit
+
+**A Windows CMD-based YouTube Video & Playlist Downloader**
+
+[![Version](https://img.shields.io/badge/Version-4.1-blue)](https://github.com/Mohit-Verma-mx/yt-Video-Downloader-By-Mohit)
+[![Platform](https://img.shields.io/badge/Platform-Windows-0078D6)](https://github.com/Mohit-Verma-mx/yt-Video-Downloader-By-Mohit)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+
+</div>
+
+## 🖥️ Application Preview
+
+<div align="center">
+  <img src="assets/terminal-v4.1.webp" width="75%" alt="YouTube Downloader V4.1 Terminal Screenshot"/>
+  <p><b>Mohit Terminal – Cyber Edition V4.1</b></p>
+</div>
+
+
+
 \# Mohit YouTube Downloader
 
 
